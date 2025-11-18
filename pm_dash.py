@@ -62,7 +62,7 @@ def get_data(path):
 
     return merged, temps
 
-merged, temps = get_data('../PM/25/fullsummer25_PM_AND_Temp_dataset.csv')
+merged, temps = get_data('fullsummer25_PM_AND_Temp_dataset.csv')
 merged['datetime'] = pd.to_datetime(merged['datetime'])
 merged = merged.sort_values('datetime')
 
